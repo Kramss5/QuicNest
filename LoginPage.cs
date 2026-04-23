@@ -50,7 +50,7 @@ namespace FinalProject
                 if (user.Password == password)
                 {
                     // Login successful
-                    MessageBox.Show($"Welcome back, {user.FullName}!",
+                    MessageBox.Show($"Hello, {user.FullName}!",
                                     "Login Successful",
                                     MessageBoxButtons.OK,
                                     MessageBoxIcon.Information);

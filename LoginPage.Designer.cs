@@ -118,7 +118,7 @@
             this.panelPassword.Controls.Add(this.btnShowPassword);
             this.panelPassword.Location = new System.Drawing.Point(35, 192);
             this.panelPassword.Name = "panelPassword";
-            this.panelPassword.Size = new System.Drawing.Size(330, 30);
+            this.panelPassword.Size = new System.Drawing.Size(330, 28);
             this.panelPassword.TabIndex = 5;
             // 
             // textBoxPass
