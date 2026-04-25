@@ -79,9 +79,9 @@
             this.labelPropHub.ForeColor = System.Drawing.Color.White;
             this.labelPropHub.Location = new System.Drawing.Point(30, 12);
             this.labelPropHub.Name = "labelPropHub";
-            this.labelPropHub.Size = new System.Drawing.Size(173, 45);
+            this.labelPropHub.Size = new System.Drawing.Size(222, 45);
             this.labelPropHub.TabIndex = 0;
-            this.labelPropHub.Text = "QuickNest";
+            this.labelPropHub.Text = "🏠 QuickNest";
             // 
             // btnBack
             // 

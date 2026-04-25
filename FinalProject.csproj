@@ -46,6 +46,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AddPropertyForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddPropertyForm.Designer.cs">
+      <DependentUpon>AddPropertyForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="BrowseAllForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -96,6 +102,9 @@
     <Compile Include="SignUp.Designer.cs">
       <DependentUpon>SignUp.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="AddPropertyForm.resx">
+      <DependentUpon>AddPropertyForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="BrowseAllForm.resx">
       <DependentUpon>BrowseAllForm.cs</DependentUpon>
     </EmbeddedResource>
@@ -144,6 +153,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="PROPERTY_MANAGEMENT_FEATURES.md" />
     <None Include="Resources\659382974_1499603888440267_6126955542496453897_n %281%29.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

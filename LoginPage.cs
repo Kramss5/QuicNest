@@ -50,7 +50,7 @@ namespace FinalProject
                 if (user.Password == password)
                 {
                     // Login successful
-                    MessageBox.Show($"Welcome back, {user.FullName}!",
+                    MessageBox.Show($"Hello, {user.FullName}!",
                                     "Login Successful",
                                     MessageBoxButtons.OK,
                                     MessageBoxIcon.Information);
@@ -58,15 +58,16 @@ namespace FinalProject
                     // Navigate based on user role
                     if (user.UserRole == "Buyer/Renter")
                     {
+                        this.Hide();
                         CustomerDashboardForm customerDash = new CustomerDashboardForm();
                         customerDash.Show();
-                        this.Hide();
                     }
                     else if (user.UserRole == "Agent/Owner")
                     {
+                        this.Hide();
                         OwnerDashBoard ownerDash = new OwnerDashBoard();
                         ownerDash.Show();
-                        this.Hide();
+                        
                     }
                     else
                     {
@@ -124,6 +125,11 @@ namespace FinalProject
             SignUp signUp = new SignUp();
             signUp.ShowDialog();
             this.Show();
+        }
+
+        private void LoginPage_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

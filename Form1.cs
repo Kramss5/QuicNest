@@ -39,7 +39,7 @@ namespace FinalProject
         {
             LoginPage lpf = new LoginPage();
 
-            lpf.ShowDialog();
+            lpf.Show();
 
             this.Hide();
         }
@@ -62,7 +62,7 @@ namespace FinalProject
         {
             SignUp su = new SignUp();
 
-            su.ShowDialog();
+            su.Show();
 
             this.Hide();
         }
@@ -74,6 +74,16 @@ namespace FinalProject
             baf.Show();
 
             this.Hide();
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

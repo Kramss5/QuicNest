@@ -63,11 +63,11 @@
             this.labelPropHub.AutoSize = true;
             this.labelPropHub.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
             this.labelPropHub.ForeColor = System.Drawing.Color.White;
-            this.labelPropHub.Location = new System.Drawing.Point(30, 12);
+            this.labelPropHub.Location = new System.Drawing.Point(16, 12);
             this.labelPropHub.Name = "labelPropHub";
-            this.labelPropHub.Size = new System.Drawing.Size(173, 45);
+            this.labelPropHub.Size = new System.Drawing.Size(222, 45);
             this.labelPropHub.TabIndex = 0;
-            this.labelPropHub.Text = "QuickNest";
+            this.labelPropHub.Text = "🏠 QuickNest";
             // 
             // btnBack
             // 
@@ -118,7 +118,7 @@
             this.panelPassword.Controls.Add(this.btnShowPassword);
             this.panelPassword.Location = new System.Drawing.Point(35, 192);
             this.panelPassword.Name = "panelPassword";
-            this.panelPassword.Size = new System.Drawing.Size(330, 30);
+            this.panelPassword.Size = new System.Drawing.Size(330, 28);
             this.panelPassword.TabIndex = 5;
             // 
             // textBoxPass
@@ -222,6 +222,7 @@
             this.Name = "LoginPage";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "PropHub - Login";
+            this.Load += new System.EventHandler(this.LoginPage_Load);
             this.panelHeader.ResumeLayout(false);
             this.panelHeader.PerformLayout();
             this.panelLogin.ResumeLayout(false);
