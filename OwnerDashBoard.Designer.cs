@@ -291,12 +291,15 @@
             // 
             // BtnBack
             // 
-            this.BtnBack.Location = new System.Drawing.Point(1002, 25);
+            this.BtnBack.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.BtnBack.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.BtnBack.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+            this.BtnBack.Location = new System.Drawing.Point(994, 16);
             this.BtnBack.Name = "BtnBack";
-            this.BtnBack.Size = new System.Drawing.Size(75, 23);
+            this.BtnBack.Size = new System.Drawing.Size(93, 40);
             this.BtnBack.TabIndex = 2;
             this.BtnBack.Text = "LogOut";
-            this.BtnBack.UseVisualStyleBackColor = true;
+            this.BtnBack.UseVisualStyleBackColor = false;
             this.BtnBack.Click += new System.EventHandler(this.BtnBack_Click);
             // 
             // OwnerDashBoard

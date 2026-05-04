@@ -77,7 +77,7 @@
             this.labelPropHub.AutoSize = true;
             this.labelPropHub.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
             this.labelPropHub.ForeColor = System.Drawing.Color.White;
-            this.labelPropHub.Location = new System.Drawing.Point(30, 12);
+            this.labelPropHub.Location = new System.Drawing.Point(14, 12);
             this.labelPropHub.Name = "labelPropHub";
             this.labelPropHub.Size = new System.Drawing.Size(222, 45);
             this.labelPropHub.TabIndex = 0;
@@ -384,6 +384,7 @@
             this.Name = "SignUp";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "PropHub - Create Account";
+            this.Load += new System.EventHandler(this.SignUp_Load);
             this.panelHeader.ResumeLayout(false);
             this.panelHeader.PerformLayout();
             this.panelSignUp.ResumeLayout(false);

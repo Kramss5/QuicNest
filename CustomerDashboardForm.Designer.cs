@@ -82,11 +82,11 @@
             // lblLogo
             // 
             this.lblLogo.AutoSize = true;
-            this.lblLogo.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblLogo.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblLogo.ForeColor = System.Drawing.Color.White;
-            this.lblLogo.Location = new System.Drawing.Point(24, 16);
+            this.lblLogo.Location = new System.Drawing.Point(13, 12);
             this.lblLogo.Name = "lblLogo";
-            this.lblLogo.Size = new System.Drawing.Size(128, 25);
+            this.lblLogo.Size = new System.Drawing.Size(169, 32);
             this.lblLogo.TabIndex = 0;
             this.lblLogo.Text = "🏠 QuickNest";
             // 
@@ -251,14 +251,13 @@
             // 
             // pnlCards
             // 
-            this.pnlCards.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(245)))), ((int)(((byte)(245)))));
-            this.pnlCards.Controls.Add(this.pnlCard1);
-            this.pnlCards.Controls.Add(this.pnlCard2);
-            this.pnlCards.Controls.Add(this.pnlCard3);
+            this.pnlCards.AutoScroll = true;
+            this.pnlCards.BackColor = System.Drawing.Color.FromArgb(245, 245, 245);
             this.pnlCards.Location = new System.Drawing.Point(40, 210);
             this.pnlCards.Name = "pnlCards";
             this.pnlCards.Size = new System.Drawing.Size(1010, 430);
             this.pnlCards.TabIndex = 3;
+            this.pnlCards.Paint += new System.Windows.Forms.PaintEventHandler(this.pnlCards_Paint);
             // 
             // pnlCard1
             // 
