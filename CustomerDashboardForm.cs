@@ -23,12 +23,9 @@ namespace FinalProject
             cmbListingType.SelectedIndexChanged += (s, e) => RefreshCards();
             cmbPropertyType.SelectedIndexChanged += (s, e) => RefreshCards();
 
+            cmbListingType.SelectedIndex = 0;
+            cmbPropertyType.SelectedIndex = 0;
         }
-
-        // ── Add Logout button dynamically into the nav panel ──
-       
-
-       
 
         protected override void OnShown(EventArgs e)
         {
@@ -39,9 +36,11 @@ namespace FinalProject
         private void RefreshCards()
         {
             pnlCards.Controls.Clear();
+            pnlCards.AutoScrollPosition = new Point(0, 0);
 
             string searchText = txtSearch.Text == _searchPlaceholder
-                ? "" : txtSearch.Text.Trim().ToLower();
+                ? ""
+                : txtSearch.Text.Trim().ToLower();
 
             string listingFilter = cmbListingType.SelectedItem?.ToString() ?? "All";
             string propertyFilter = cmbPropertyType.SelectedItem?.ToString() ?? "All Types";
@@ -72,34 +71,59 @@ namespace FinalProject
                     AutoSize = true,
                     Location = new Point(12, 12)
                 };
+
                 pnlCards.Controls.Add(empty);
+                pnlCards.AutoScrollMinSize = new Size(0, 0);
                 return;
             }
 
-            int cardW = 318, cardH = 300, gap = 28, col = 0, row = 0;
+            int cardW = 318;
+            int cardH = 300;
+            int gap = 28;
+            int col = 0;
+            int row = 0;
+            int columns = 3;
+
             Color[] colors =
             {
-                Color.FromArgb(226, 232, 240), Color.FromArgb(30,  41,  59),
-                Color.FromArgb(199, 210, 224), Color.FromArgb(209, 231, 221),
-                Color.FromArgb(255, 243, 205), Color.FromArgb(237, 211, 255)
+                Color.FromArgb(226, 232, 240),
+                Color.FromArgb(30, 41, 59),
+                Color.FromArgb(199, 210, 224),
+                Color.FromArgb(209, 231, 221),
+                Color.FromArgb(255, 243, 205),
+                Color.FromArgb(237, 211, 255)
             };
 
             for (int i = 0; i < publicProps.Count; i++)
             {
                 pnlCards.Controls.Add(BuildCustomerCard(
                     publicProps[i],
-                    col * (cardW + gap), row * (cardH + gap),
-                    cardW, cardH, colors[i % colors.Length]));
+                    col * (cardW + gap),
+                    row * (cardH + gap),
+                    cardW,
+                    cardH,
+                    colors[i % colors.Length]));
 
-                if (++col >= 3) { col = 0; row++; }
+                col++;
+
+                if (col >= columns)
+                {
+                    col = 0;
+                    row++;
+                }
             }
 
-            pnlCards.Height = Math.Max(300,
-                (int)Math.Ceiling(publicProps.Count / 3.0) * (cardH + gap));
+            int rows = (int)Math.Ceiling(publicProps.Count / (double)columns);
+            pnlCards.AutoScrollMinSize = new Size(0, rows * (cardH + gap));
         }
 
-        private Panel BuildCustomerCard(OwnerDashBoard.Property prop,
-            int x, int y, int cardW, int cardH, Color imgBg)
+        private Panel BuildCustomerCard(
+            OwnerDashBoard.Property prop,
+            int x,
+            int y,
+            int cardW,
+            int cardH,
+            Color imgBg)
         {
             Panel card = new Panel
             {
@@ -108,7 +132,6 @@ namespace FinalProject
                 BackColor = Color.White
             };
 
-            // Image panel
             Panel imgPanel = new Panel
             {
                 Size = new Size(cardW, 150),
@@ -124,8 +147,12 @@ namespace FinalProject
                     Location = new Point(0, 0),
                     SizeMode = PictureBoxSizeMode.StretchImage
                 };
+
                 using (var ms = new MemoryStream(prop.ImageData))
+                {
                     pb.Image = Image.FromStream(ms);
+                }
+
                 imgPanel.Controls.Add(pb);
             }
 
@@ -135,8 +162,8 @@ namespace FinalProject
                 Font = new Font("Segoe UI", 8F, FontStyle.Bold),
                 ForeColor = Color.White,
                 BackColor = prop.PropertyType == "Rent"
-                            ? Color.FromArgb(37, 99, 235)
-                            : Color.FromArgb(22, 163, 74),
+                    ? Color.FromArgb(37, 99, 235)
+                    : Color.FromArgb(22, 163, 74),
                 AutoSize = true,
                 Location = new Point(10, 10),
                 Padding = new Padding(6, 3, 6, 3)
@@ -174,7 +201,7 @@ namespace FinalProject
             card.Controls.Add(new Label
             {
                 Text = "₱" + prop.Price.ToString("N0") +
-                            (prop.PropertyType == "Rent" ? "/mo" : ""),
+                       (prop.PropertyType == "Rent" ? "/mo" : ""),
                 Font = new Font("Segoe UI", 11F, FontStyle.Bold),
                 ForeColor = Color.FromArgb(37, 99, 235),
                 AutoSize = true,
@@ -213,26 +240,33 @@ namespace FinalProject
             }
         }
 
-        // Back button also acts as logout
         private void BackBtn_Click(object sender, EventArgs e)
         {
-            this.Close();
-
             LoginPage lp = new LoginPage();
             lp.Show();
-            this.Hide();
+            this.Close();
         }
 
         private void trkPrice_Scroll(object sender, EventArgs e)
         {
             int val = trkPrice.Value;
+
             lblMaxPrice.Text = val >= 1_000_000
                 ? $"Max Price: ₱{val / 1_000_000.0:0.#}M"
                 : $"Max Price: ₱{val:N0}";
+
             RefreshCards();
         }
 
         private void pnlNav_Paint(object sender, PaintEventArgs e)
+        {
+        }
+
+        private void pnlCards_Paint(object sender, PaintEventArgs e)
+        {
+        }
+
+        private void CustomerDashboardForm_Load(object sender, EventArgs e)
         {
 
         }

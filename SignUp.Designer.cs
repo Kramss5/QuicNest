@@ -57,7 +57,6 @@
             this.textBoxConfirmPassword = new System.Windows.Forms.TextBox();
             this.panelHeader.SuspendLayout();
             this.panelSignUp.SuspendLayout();
-            this.panelConfirmPassword.SuspendLayout();
             this.panelPassword.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -68,8 +67,9 @@
             this.panelHeader.Controls.Add(this.btnBack);
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelHeader.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(600, 70);
+            this.panelHeader.Size = new System.Drawing.Size(800, 86);
             this.panelHeader.TabIndex = 0;
             // 
             // labelPropHub
@@ -77,9 +77,10 @@
             this.labelPropHub.AutoSize = true;
             this.labelPropHub.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
             this.labelPropHub.ForeColor = System.Drawing.Color.White;
-            this.labelPropHub.Location = new System.Drawing.Point(30, 12);
+            this.labelPropHub.Location = new System.Drawing.Point(19, 15);
+            this.labelPropHub.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelPropHub.Name = "labelPropHub";
-            this.labelPropHub.Size = new System.Drawing.Size(222, 45);
+            this.labelPropHub.Size = new System.Drawing.Size(284, 54);
             this.labelPropHub.TabIndex = 0;
             this.labelPropHub.Text = "🏠 QuickNest";
             // 
@@ -89,9 +90,10 @@
             this.btnBack.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnBack.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.btnBack.ForeColor = System.Drawing.Color.White;
-            this.btnBack.Location = new System.Drawing.Point(500, 20);
+            this.btnBack.Location = new System.Drawing.Point(667, 25);
+            this.btnBack.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnBack.Name = "btnBack";
-            this.btnBack.Size = new System.Drawing.Size(75, 30);
+            this.btnBack.Size = new System.Drawing.Size(100, 37);
             this.btnBack.TabIndex = 1;
             this.btnBack.Text = "← Back";
             this.btnBack.UseVisualStyleBackColor = false;
@@ -100,6 +102,8 @@
             // panelSignUp
             // 
             this.panelSignUp.BackColor = System.Drawing.Color.White;
+            this.panelSignUp.Controls.Add(this.btnShowConfirmPassword);
+            this.panelSignUp.Controls.Add(this.textBoxConfirmPasswordField);
             this.panelSignUp.Controls.Add(this.panelConfirmPassword);
             this.panelSignUp.Controls.Add(this.panelPassword);
             this.panelSignUp.Controls.Add(this.btnCreateAccount);
@@ -118,27 +122,28 @@
             this.panelSignUp.Controls.Add(this.labelFullName);
             this.panelSignUp.Controls.Add(this.labelSubtitle);
             this.panelSignUp.Controls.Add(this.labelCreateAccount);
-            this.panelSignUp.Location = new System.Drawing.Point(100, 90);
+            this.panelSignUp.Location = new System.Drawing.Point(133, 111);
+            this.panelSignUp.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panelSignUp.Name = "panelSignUp";
-            this.panelSignUp.Size = new System.Drawing.Size(400, 580);
+            this.panelSignUp.Size = new System.Drawing.Size(533, 714);
             this.panelSignUp.TabIndex = 1;
             // 
             // panelConfirmPassword
             // 
-            this.panelConfirmPassword.Controls.Add(this.textBoxConfirmPasswordField);
-            this.panelConfirmPassword.Controls.Add(this.btnShowConfirmPassword);
-            this.panelConfirmPassword.Location = new System.Drawing.Point(35, 375);
+            this.panelConfirmPassword.Location = new System.Drawing.Point(47, 422);
+            this.panelConfirmPassword.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panelConfirmPassword.Name = "panelConfirmPassword";
-            this.panelConfirmPassword.Size = new System.Drawing.Size(330, 30);
+            this.panelConfirmPassword.Size = new System.Drawing.Size(440, 33);
             this.panelConfirmPassword.TabIndex = 19;
             // 
             // textBoxConfirmPasswordField
             // 
             this.textBoxConfirmPasswordField.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxConfirmPasswordField.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.textBoxConfirmPasswordField.Location = new System.Drawing.Point(0, 0);
+            this.textBoxConfirmPasswordField.Location = new System.Drawing.Point(47, 422);
+            this.textBoxConfirmPasswordField.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.textBoxConfirmPasswordField.Name = "textBoxConfirmPasswordField";
-            this.textBoxConfirmPasswordField.Size = new System.Drawing.Size(285, 27);
+            this.textBoxConfirmPasswordField.Size = new System.Drawing.Size(379, 32);
             this.textBoxConfirmPasswordField.TabIndex = 9;
             this.textBoxConfirmPasswordField.UseSystemPasswordChar = true;
             // 
@@ -148,9 +153,10 @@
             this.btnShowConfirmPassword.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnShowConfirmPassword.Font = new System.Drawing.Font("Segoe UI", 8F);
             this.btnShowConfirmPassword.ForeColor = System.Drawing.Color.Gray;
-            this.btnShowConfirmPassword.Location = new System.Drawing.Point(285, 0);
+            this.btnShowConfirmPassword.Location = new System.Drawing.Point(426, 422);
+            this.btnShowConfirmPassword.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnShowConfirmPassword.Name = "btnShowConfirmPassword";
-            this.btnShowConfirmPassword.Size = new System.Drawing.Size(45, 27);
+            this.btnShowConfirmPassword.Size = new System.Drawing.Size(60, 33);
             this.btnShowConfirmPassword.TabIndex = 1;
             this.btnShowConfirmPassword.Text = "👁";
             this.btnShowConfirmPassword.UseVisualStyleBackColor = false;
@@ -160,9 +166,10 @@
             // 
             this.panelPassword.Controls.Add(this.textBoxPassword);
             this.panelPassword.Controls.Add(this.btnShowPassword);
-            this.panelPassword.Location = new System.Drawing.Point(35, 272);
+            this.panelPassword.Location = new System.Drawing.Point(47, 335);
+            this.panelPassword.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panelPassword.Name = "panelPassword";
-            this.panelPassword.Size = new System.Drawing.Size(330, 30);
+            this.panelPassword.Size = new System.Drawing.Size(440, 37);
             this.panelPassword.TabIndex = 18;
             // 
             // textBoxPassword
@@ -170,8 +177,9 @@
             this.textBoxPassword.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxPassword.Font = new System.Drawing.Font("Segoe UI", 11F);
             this.textBoxPassword.Location = new System.Drawing.Point(0, 0);
+            this.textBoxPassword.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.textBoxPassword.Name = "textBoxPassword";
-            this.textBoxPassword.Size = new System.Drawing.Size(285, 27);
+            this.textBoxPassword.Size = new System.Drawing.Size(379, 32);
             this.textBoxPassword.TabIndex = 9;
             this.textBoxPassword.UseSystemPasswordChar = true;
             // 
@@ -181,9 +189,10 @@
             this.btnShowPassword.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnShowPassword.Font = new System.Drawing.Font("Segoe UI", 8F);
             this.btnShowPassword.ForeColor = System.Drawing.Color.Gray;
-            this.btnShowPassword.Location = new System.Drawing.Point(285, 0);
+            this.btnShowPassword.Location = new System.Drawing.Point(380, 0);
+            this.btnShowPassword.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnShowPassword.Name = "btnShowPassword";
-            this.btnShowPassword.Size = new System.Drawing.Size(45, 27);
+            this.btnShowPassword.Size = new System.Drawing.Size(60, 33);
             this.btnShowPassword.TabIndex = 1;
             this.btnShowPassword.Text = "👁";
             this.btnShowPassword.UseVisualStyleBackColor = false;
@@ -195,9 +204,10 @@
             this.btnCreateAccount.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCreateAccount.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
             this.btnCreateAccount.ForeColor = System.Drawing.Color.White;
-            this.btnCreateAccount.Location = new System.Drawing.Point(35, 510);
+            this.btnCreateAccount.Location = new System.Drawing.Point(47, 628);
+            this.btnCreateAccount.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnCreateAccount.Name = "btnCreateAccount";
-            this.btnCreateAccount.Size = new System.Drawing.Size(330, 45);
+            this.btnCreateAccount.Size = new System.Drawing.Size(440, 55);
             this.btnCreateAccount.TabIndex = 17;
             this.btnCreateAccount.Text = "Create Account";
             this.btnCreateAccount.UseVisualStyleBackColor = false;
@@ -207,9 +217,10 @@
             // 
             this.radioAgentOwner.AutoSize = true;
             this.radioAgentOwner.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.radioAgentOwner.Location = new System.Drawing.Point(199, 466);
+            this.radioAgentOwner.Location = new System.Drawing.Point(265, 574);
+            this.radioAgentOwner.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.radioAgentOwner.Name = "radioAgentOwner";
-            this.radioAgentOwner.Size = new System.Drawing.Size(110, 23);
+            this.radioAgentOwner.Size = new System.Drawing.Size(134, 27);
             this.radioAgentOwner.TabIndex = 16;
             this.radioAgentOwner.TabStop = true;
             this.radioAgentOwner.Text = "Agent/Owner";
@@ -219,9 +230,10 @@
             // 
             this.radioBuyerRenter.AutoSize = true;
             this.radioBuyerRenter.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.radioBuyerRenter.Location = new System.Drawing.Point(74, 466);
+            this.radioBuyerRenter.Location = new System.Drawing.Point(99, 574);
+            this.radioBuyerRenter.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.radioBuyerRenter.Name = "radioBuyerRenter";
-            this.radioBuyerRenter.Size = new System.Drawing.Size(107, 23);
+            this.radioBuyerRenter.Size = new System.Drawing.Size(131, 27);
             this.radioBuyerRenter.TabIndex = 15;
             this.radioBuyerRenter.TabStop = true;
             this.radioBuyerRenter.Text = "Buyer/Renter";
@@ -232,9 +244,10 @@
             this.labelUserType.AutoSize = true;
             this.labelUserType.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.labelUserType.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
-            this.labelUserType.Location = new System.Drawing.Point(35, 435);
+            this.labelUserType.Location = new System.Drawing.Point(47, 535);
+            this.labelUserType.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelUserType.Name = "labelUserType";
-            this.labelUserType.Size = new System.Drawing.Size(62, 19);
+            this.labelUserType.Size = new System.Drawing.Size(74, 23);
             this.labelUserType.TabIndex = 14;
             this.labelUserType.Text = "I am a...";
             // 
@@ -243,9 +256,10 @@
             this.labelConfirmHint.AutoSize = true;
             this.labelConfirmHint.Font = new System.Drawing.Font("Segoe UI", 8F);
             this.labelConfirmHint.ForeColor = System.Drawing.Color.Gray;
-            this.labelConfirmHint.Location = new System.Drawing.Point(40, 405);
+            this.labelConfirmHint.Location = new System.Drawing.Point(47, 500);
+            this.labelConfirmHint.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelConfirmHint.Name = "labelConfirmHint";
-            this.labelConfirmHint.Size = new System.Drawing.Size(130, 13);
+            this.labelConfirmHint.Size = new System.Drawing.Size(156, 19);
             this.labelConfirmHint.TabIndex = 13;
             this.labelConfirmHint.Text = "Re-enter your password";
             // 
@@ -254,9 +268,10 @@
             this.labelConfirmPassword.AutoSize = true;
             this.labelConfirmPassword.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.labelConfirmPassword.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
-            this.labelConfirmPassword.Location = new System.Drawing.Point(35, 355);
+            this.labelConfirmPassword.Location = new System.Drawing.Point(43, 395);
+            this.labelConfirmPassword.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelConfirmPassword.Name = "labelConfirmPassword";
-            this.labelConfirmPassword.Size = new System.Drawing.Size(131, 19);
+            this.labelConfirmPassword.Size = new System.Drawing.Size(156, 23);
             this.labelConfirmPassword.TabIndex = 11;
             this.labelConfirmPassword.Text = "Confirm Password";
             // 
@@ -265,9 +280,10 @@
             this.labelPasswordHint.AutoSize = true;
             this.labelPasswordHint.Font = new System.Drawing.Font("Segoe UI", 8F);
             this.labelPasswordHint.ForeColor = System.Drawing.Color.Gray;
-            this.labelPasswordHint.Location = new System.Drawing.Point(40, 325);
+            this.labelPasswordHint.Location = new System.Drawing.Point(53, 376);
+            this.labelPasswordHint.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelPasswordHint.Name = "labelPasswordHint";
-            this.labelPasswordHint.Size = new System.Drawing.Size(109, 13);
+            this.labelPasswordHint.Size = new System.Drawing.Size(133, 19);
             this.labelPasswordHint.TabIndex = 10;
             this.labelPasswordHint.Text = "At least 6 characters";
             // 
@@ -276,9 +292,10 @@
             this.labelPassword.AutoSize = true;
             this.labelPassword.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.labelPassword.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
-            this.labelPassword.Location = new System.Drawing.Point(35, 250);
+            this.labelPassword.Location = new System.Drawing.Point(47, 308);
+            this.labelPassword.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelPassword.Name = "labelPassword";
-            this.labelPassword.Size = new System.Drawing.Size(73, 19);
+            this.labelPassword.Size = new System.Drawing.Size(85, 23);
             this.labelPassword.TabIndex = 8;
             this.labelPassword.Text = "Password";
             // 
@@ -287,18 +304,20 @@
             this.labelEmailHint.AutoSize = true;
             this.labelEmailHint.Font = new System.Drawing.Font("Segoe UI", 8F);
             this.labelEmailHint.ForeColor = System.Drawing.Color.Gray;
-            this.labelEmailHint.Location = new System.Drawing.Point(40, 227);
+            this.labelEmailHint.Location = new System.Drawing.Point(53, 279);
+            this.labelEmailHint.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelEmailHint.Name = "labelEmailHint";
-            this.labelEmailHint.Size = new System.Drawing.Size(92, 13);
+            this.labelEmailHint.Size = new System.Drawing.Size(111, 19);
             this.labelEmailHint.TabIndex = 7;
             this.labelEmailHint.Text = "your@email.com";
             // 
             // textBoxEmail
             // 
             this.textBoxEmail.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.textBoxEmail.Location = new System.Drawing.Point(35, 197);
+            this.textBoxEmail.Location = new System.Drawing.Point(47, 242);
+            this.textBoxEmail.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.textBoxEmail.Name = "textBoxEmail";
-            this.textBoxEmail.Size = new System.Drawing.Size(330, 27);
+            this.textBoxEmail.Size = new System.Drawing.Size(439, 32);
             this.textBoxEmail.TabIndex = 6;
             // 
             // labelEmail
@@ -306,9 +325,10 @@
             this.labelEmail.AutoSize = true;
             this.labelEmail.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.labelEmail.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
-            this.labelEmail.Location = new System.Drawing.Point(35, 175);
+            this.labelEmail.Location = new System.Drawing.Point(47, 215);
+            this.labelEmail.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelEmail.Name = "labelEmail";
-            this.labelEmail.Size = new System.Drawing.Size(103, 19);
+            this.labelEmail.Size = new System.Drawing.Size(123, 23);
             this.labelEmail.TabIndex = 5;
             this.labelEmail.Text = "Email Address";
             // 
@@ -317,18 +337,20 @@
             this.labelNameHint.AutoSize = true;
             this.labelNameHint.Font = new System.Drawing.Font("Segoe UI", 8F);
             this.labelNameHint.ForeColor = System.Drawing.Color.Gray;
-            this.labelNameHint.Location = new System.Drawing.Point(40, 152);
+            this.labelNameHint.Location = new System.Drawing.Point(53, 187);
+            this.labelNameHint.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelNameHint.Name = "labelNameHint";
-            this.labelNameHint.Size = new System.Drawing.Size(56, 13);
+            this.labelNameHint.Size = new System.Drawing.Size(67, 19);
             this.labelNameHint.TabIndex = 4;
             this.labelNameHint.Text = "John Doe";
             // 
             // textBoxFullName
             // 
             this.textBoxFullName.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.textBoxFullName.Location = new System.Drawing.Point(35, 122);
+            this.textBoxFullName.Location = new System.Drawing.Point(47, 150);
+            this.textBoxFullName.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.textBoxFullName.Name = "textBoxFullName";
-            this.textBoxFullName.Size = new System.Drawing.Size(330, 27);
+            this.textBoxFullName.Size = new System.Drawing.Size(439, 32);
             this.textBoxFullName.TabIndex = 3;
             // 
             // labelFullName
@@ -336,9 +358,10 @@
             this.labelFullName.AutoSize = true;
             this.labelFullName.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.labelFullName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
-            this.labelFullName.Location = new System.Drawing.Point(35, 100);
+            this.labelFullName.Location = new System.Drawing.Point(47, 123);
+            this.labelFullName.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelFullName.Name = "labelFullName";
-            this.labelFullName.Size = new System.Drawing.Size(76, 19);
+            this.labelFullName.Size = new System.Drawing.Size(91, 23);
             this.labelFullName.TabIndex = 2;
             this.labelFullName.Text = "Full Name";
             // 
@@ -347,9 +370,10 @@
             this.labelSubtitle.AutoSize = true;
             this.labelSubtitle.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.labelSubtitle.ForeColor = System.Drawing.Color.Gray;
-            this.labelSubtitle.Location = new System.Drawing.Point(35, 60);
+            this.labelSubtitle.Location = new System.Drawing.Point(47, 74);
+            this.labelSubtitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelSubtitle.Name = "labelSubtitle";
-            this.labelSubtitle.Size = new System.Drawing.Size(227, 19);
+            this.labelSubtitle.Size = new System.Drawing.Size(280, 23);
             this.labelSubtitle.TabIndex = 1;
             this.labelSubtitle.Text = "Join us to find your dream property";
             // 
@@ -358,9 +382,10 @@
             this.labelCreateAccount.AutoSize = true;
             this.labelCreateAccount.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold);
             this.labelCreateAccount.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
-            this.labelCreateAccount.Location = new System.Drawing.Point(30, 20);
+            this.labelCreateAccount.Location = new System.Drawing.Point(40, 25);
+            this.labelCreateAccount.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelCreateAccount.Name = "labelCreateAccount";
-            this.labelCreateAccount.Size = new System.Drawing.Size(213, 37);
+            this.labelCreateAccount.Size = new System.Drawing.Size(263, 46);
             this.labelCreateAccount.TabIndex = 0;
             this.labelCreateAccount.Text = "Create Account";
             // 
@@ -369,27 +394,27 @@
             this.textBoxConfirmPassword.Font = new System.Drawing.Font("Segoe UI", 11F);
             this.textBoxConfirmPassword.Location = new System.Drawing.Point(35, 347);
             this.textBoxConfirmPassword.Name = "textBoxConfirmPassword";
-            this.textBoxConfirmPassword.Size = new System.Drawing.Size(330, 27);
+            this.textBoxConfirmPassword.Size = new System.Drawing.Size(330, 32);
             this.textBoxConfirmPassword.TabIndex = 12;
             this.textBoxConfirmPassword.UseSystemPasswordChar = true;
             // 
             // SignUp
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(236)))), ((int)(((byte)(240)))), ((int)(((byte)(241)))));
-            this.ClientSize = new System.Drawing.Size(600, 700);
+            this.ClientSize = new System.Drawing.Size(800, 862);
             this.Controls.Add(this.panelSignUp);
             this.Controls.Add(this.panelHeader);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "SignUp";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "PropHub - Create Account";
+            this.Load += new System.EventHandler(this.SignUp_Load);
             this.panelHeader.ResumeLayout(false);
             this.panelHeader.PerformLayout();
             this.panelSignUp.ResumeLayout(false);
             this.panelSignUp.PerformLayout();
-            this.panelConfirmPassword.ResumeLayout(false);
-            this.panelConfirmPassword.PerformLayout();
             this.panelPassword.ResumeLayout(false);
             this.panelPassword.PerformLayout();
             this.ResumeLayout(false);
