@@ -129,5 +129,10 @@ namespace FinalProject
         {
             this.Close();
         }
+
+        private void AddPropertyForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

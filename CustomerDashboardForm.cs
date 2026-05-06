@@ -265,5 +265,10 @@ namespace FinalProject
         private void pnlCards_Paint(object sender, PaintEventArgs e)
         {
         }
+
+        private void CustomerDashboardForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

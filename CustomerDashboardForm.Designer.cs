@@ -57,7 +57,6 @@
             this.pnlBody.SuspendLayout();
             this.pnlFilters.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.trkPrice)).BeginInit();
-            this.pnlCards.SuspendLayout();
             this.pnlCard1.SuspendLayout();
             this.pnlCard1Img.SuspendLayout();
             this.pnlCard2.SuspendLayout();
@@ -86,7 +85,7 @@
             this.lblLogo.ForeColor = System.Drawing.Color.White;
             this.lblLogo.Location = new System.Drawing.Point(13, 12);
             this.lblLogo.Name = "lblLogo";
-            this.lblLogo.Size = new System.Drawing.Size(169, 32);
+            this.lblLogo.Size = new System.Drawing.Size(214, 41);
             this.lblLogo.TabIndex = 0;
             this.lblLogo.Text = "🏠 QuickNest";
             // 
@@ -102,7 +101,7 @@
             this.BackBtn.Name = "BackBtn";
             this.BackBtn.Size = new System.Drawing.Size(80, 32);
             this.BackBtn.TabIndex = 5;
-            this.BackBtn.Text = "← Back";
+            this.BackBtn.Text = "Logout";
             this.BackBtn.UseVisualStyleBackColor = false;
             this.BackBtn.Click += new System.EventHandler(this.BackBtn_Click);
             // 
@@ -127,7 +126,7 @@
             this.lblPageTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(20)))), ((int)(((byte)(20)))));
             this.lblPageTitle.Location = new System.Drawing.Point(40, 24);
             this.lblPageTitle.Name = "lblPageTitle";
-            this.lblPageTitle.Size = new System.Drawing.Size(204, 30);
+            this.lblPageTitle.Size = new System.Drawing.Size(253, 37);
             this.lblPageTitle.TabIndex = 0;
             this.lblPageTitle.Text = "Browse Properties";
             // 
@@ -138,7 +137,7 @@
             this.lblPageSub.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(120)))), ((int)(((byte)(120)))));
             this.lblPageSub.Location = new System.Drawing.Point(40, 57);
             this.lblPageSub.Name = "lblPageSub";
-            this.lblPageSub.Size = new System.Drawing.Size(118, 15);
+            this.lblPageSub.Size = new System.Drawing.Size(153, 20);
             this.lblPageSub.TabIndex = 1;
             this.lblPageSub.Text = "7 properties available";
             // 
@@ -166,7 +165,7 @@
             this.txtSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
             this.txtSearch.Location = new System.Drawing.Point(16, 14);
             this.txtSearch.Name = "txtSearch";
-            this.txtSearch.Size = new System.Drawing.Size(978, 25);
+            this.txtSearch.Size = new System.Drawing.Size(978, 30);
             this.txtSearch.TabIndex = 0;
             // 
             // lblListingType
@@ -176,7 +175,7 @@
             this.lblListingType.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
             this.lblListingType.Location = new System.Drawing.Point(16, 54);
             this.lblListingType.Name = "lblListingType";
-            this.lblListingType.Size = new System.Drawing.Size(67, 13);
+            this.lblListingType.Size = new System.Drawing.Size(81, 19);
             this.lblListingType.TabIndex = 1;
             this.lblListingType.Text = "Listing Type";
             // 
@@ -192,7 +191,7 @@
             "For Sale"});
             this.cmbListingType.Location = new System.Drawing.Point(16, 72);
             this.cmbListingType.Name = "cmbListingType";
-            this.cmbListingType.Size = new System.Drawing.Size(200, 23);
+            this.cmbListingType.Size = new System.Drawing.Size(200, 28);
             this.cmbListingType.TabIndex = 2;
             // 
             // lblPropertyType
@@ -202,7 +201,7 @@
             this.lblPropertyType.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
             this.lblPropertyType.Location = new System.Drawing.Point(232, 54);
             this.lblPropertyType.Name = "lblPropertyType";
-            this.lblPropertyType.Size = new System.Drawing.Size(76, 13);
+            this.lblPropertyType.Size = new System.Drawing.Size(94, 19);
             this.lblPropertyType.TabIndex = 3;
             this.lblPropertyType.Text = "Property Type";
             // 
@@ -221,7 +220,7 @@
             "Villa"});
             this.cmbPropertyType.Location = new System.Drawing.Point(232, 72);
             this.cmbPropertyType.Name = "cmbPropertyType";
-            this.cmbPropertyType.Size = new System.Drawing.Size(200, 23);
+            this.cmbPropertyType.Size = new System.Drawing.Size(200, 28);
             this.cmbPropertyType.TabIndex = 4;
             // 
             // lblMaxPrice
@@ -231,28 +230,28 @@
             this.lblMaxPrice.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
             this.lblMaxPrice.Location = new System.Drawing.Point(450, 54);
             this.lblMaxPrice.Name = "lblMaxPrice";
-            this.lblMaxPrice.Size = new System.Drawing.Size(121, 13);
+            this.lblMaxPrice.Size = new System.Drawing.Size(126, 19);
             this.lblMaxPrice.TabIndex = 5;
-            this.lblMaxPrice.Text = "Max Price: ₱50,000,000";
+            this.lblMaxPrice.Text = "Max Price: ₱50,000";
             // 
             // trkPrice
             // 
             this.trkPrice.BackColor = System.Drawing.Color.White;
-            this.trkPrice.LargeChange = 5000000;
+            this.trkPrice.LargeChange = 50000;
             this.trkPrice.Location = new System.Drawing.Point(450, 70);
-            this.trkPrice.Maximum = 50000000;
+            this.trkPrice.Maximum = 50000;
             this.trkPrice.Name = "trkPrice";
-            this.trkPrice.Size = new System.Drawing.Size(540, 45);
-            this.trkPrice.SmallChange = 500000;
+            this.trkPrice.Size = new System.Drawing.Size(540, 56);
+            this.trkPrice.SmallChange = 50000;
             this.trkPrice.TabIndex = 6;
-            this.trkPrice.TickFrequency = 5000000;
-            this.trkPrice.Value = 50000000;
+            this.trkPrice.TickFrequency = 50000;
+            this.trkPrice.Value = 50000;
             this.trkPrice.Scroll += new System.EventHandler(this.trkPrice_Scroll);
             // 
             // pnlCards
             // 
             this.pnlCards.AutoScroll = true;
-            this.pnlCards.BackColor = System.Drawing.Color.FromArgb(245, 245, 245);
+            this.pnlCards.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(245)))), ((int)(((byte)(245)))));
             this.pnlCards.Location = new System.Drawing.Point(40, 210);
             this.pnlCards.Name = "pnlCards";
             this.pnlCards.Size = new System.Drawing.Size(1010, 430);
@@ -291,7 +290,7 @@
             this.lblBadge1.Location = new System.Drawing.Point(10, 10);
             this.lblBadge1.Name = "lblBadge1";
             this.lblBadge1.Padding = new System.Windows.Forms.Padding(6, 3, 6, 3);
-            this.lblBadge1.Size = new System.Drawing.Size(63, 19);
+            this.lblBadge1.Size = new System.Drawing.Size(77, 25);
             this.lblBadge1.TabIndex = 0;
             this.lblBadge1.Text = "For Rent";
             // 
@@ -312,7 +311,7 @@
             this.lblCard1Loc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(110)))), ((int)(((byte)(110)))), ((int)(((byte)(110)))));
             this.lblCard1Loc.Location = new System.Drawing.Point(12, 202);
             this.lblCard1Loc.Name = "lblCard1Loc";
-            this.lblCard1Loc.Size = new System.Drawing.Size(130, 15);
+            this.lblCard1Loc.Size = new System.Drawing.Size(175, 20);
             this.lblCard1Loc.TabIndex = 2;
             this.lblCard1Loc.Text = "📍 Makati, Metro Manila";
             // 
@@ -323,7 +322,7 @@
             this.lblCard1Specs.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.lblCard1Specs.Location = new System.Drawing.Point(12, 222);
             this.lblCard1Specs.Name = "lblCard1Specs";
-            this.lblCard1Specs.Size = new System.Drawing.Size(147, 13);
+            this.lblCard1Specs.Size = new System.Drawing.Size(198, 19);
             this.lblCard1Specs.TabIndex = 3;
             this.lblCard1Specs.Text = "🛏 2 BR   🚿 2 BA   ⬚ 65 sqm";
             // 
@@ -334,7 +333,7 @@
             this.lblCard1Price.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
             this.lblCard1Price.Location = new System.Drawing.Point(12, 252);
             this.lblCard1Price.Name = "lblCard1Price";
-            this.lblCard1Price.Size = new System.Drawing.Size(98, 20);
+            this.lblCard1Price.Size = new System.Drawing.Size(121, 25);
             this.lblCard1Price.TabIndex = 4;
             this.lblCard1Price.Text = "₱35,000/mo";
             // 
@@ -347,7 +346,7 @@
             this.lblCard1Tag.Location = new System.Drawing.Point(248, 258);
             this.lblCard1Tag.Name = "lblCard1Tag";
             this.lblCard1Tag.Padding = new System.Windows.Forms.Padding(6, 2, 6, 2);
-            this.lblCard1Tag.Size = new System.Drawing.Size(54, 17);
+            this.lblCard1Tag.Size = new System.Drawing.Size(62, 23);
             this.lblCard1Tag.TabIndex = 5;
             this.lblCard1Tag.Text = "Condo";
             // 
@@ -383,7 +382,7 @@
             this.lblBadge2.Location = new System.Drawing.Point(10, 10);
             this.lblBadge2.Name = "lblBadge2";
             this.lblBadge2.Padding = new System.Windows.Forms.Padding(6, 3, 6, 3);
-            this.lblBadge2.Size = new System.Drawing.Size(60, 19);
+            this.lblBadge2.Size = new System.Drawing.Size(75, 25);
             this.lblBadge2.TabIndex = 0;
             this.lblBadge2.Text = "For Sale";
             // 
@@ -404,7 +403,7 @@
             this.lblCard2Loc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(110)))), ((int)(((byte)(110)))), ((int)(((byte)(110)))));
             this.lblCard2Loc.Location = new System.Drawing.Point(12, 202);
             this.lblCard2Loc.Name = "lblCard2Loc";
-            this.lblCard2Loc.Size = new System.Drawing.Size(159, 15);
+            this.lblCard2Loc.Size = new System.Drawing.Size(210, 20);
             this.lblCard2Loc.TabIndex = 2;
             this.lblCard2Loc.Text = "📍 Quezon City, Metro Manila";
             // 
@@ -415,7 +414,7 @@
             this.lblCard2Specs.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.lblCard2Specs.Location = new System.Drawing.Point(12, 222);
             this.lblCard2Specs.Name = "lblCard2Specs";
-            this.lblCard2Specs.Size = new System.Drawing.Size(153, 13);
+            this.lblCard2Specs.Size = new System.Drawing.Size(206, 19);
             this.lblCard2Specs.TabIndex = 3;
             this.lblCard2Specs.Text = "🛏 4 BR   🚿 3 BA   ⬚ 180 sqm";
             // 
@@ -426,7 +425,7 @@
             this.lblCard2Price.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
             this.lblCard2Price.Location = new System.Drawing.Point(12, 252);
             this.lblCard2Price.Name = "lblCard2Price";
-            this.lblCard2Price.Size = new System.Drawing.Size(90, 20);
+            this.lblCard2Price.Size = new System.Drawing.Size(111, 25);
             this.lblCard2Price.TabIndex = 4;
             this.lblCard2Price.Text = "₱8,500,000";
             // 
@@ -439,7 +438,7 @@
             this.lblCard2Tag.Location = new System.Drawing.Point(248, 258);
             this.lblCard2Tag.Name = "lblCard2Tag";
             this.lblCard2Tag.Padding = new System.Windows.Forms.Padding(6, 2, 6, 2);
-            this.lblCard2Tag.Size = new System.Drawing.Size(52, 17);
+            this.lblCard2Tag.Size = new System.Drawing.Size(60, 23);
             this.lblCard2Tag.TabIndex = 5;
             this.lblCard2Tag.Text = "House";
             // 
@@ -475,7 +474,7 @@
             this.lblBadge3.Location = new System.Drawing.Point(10, 10);
             this.lblBadge3.Name = "lblBadge3";
             this.lblBadge3.Padding = new System.Windows.Forms.Padding(6, 3, 6, 3);
-            this.lblBadge3.Size = new System.Drawing.Size(63, 19);
+            this.lblBadge3.Size = new System.Drawing.Size(77, 25);
             this.lblBadge3.TabIndex = 0;
             this.lblBadge3.Text = "For Rent";
             // 
@@ -496,7 +495,7 @@
             this.lblCard3Loc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(110)))), ((int)(((byte)(110)))), ((int)(((byte)(110)))));
             this.lblCard3Loc.Location = new System.Drawing.Point(12, 202);
             this.lblCard3Loc.Name = "lblCard3Loc";
-            this.lblCard3Loc.Size = new System.Drawing.Size(168, 15);
+            this.lblCard3Loc.Size = new System.Drawing.Size(221, 20);
             this.lblCard3Loc.TabIndex = 2;
             this.lblCard3Loc.Text = "📍 Mandaluyong, Metro Manila";
             // 
@@ -507,7 +506,7 @@
             this.lblCard3Specs.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.lblCard3Specs.Location = new System.Drawing.Point(12, 222);
             this.lblCard3Specs.Name = "lblCard3Specs";
-            this.lblCard3Specs.Size = new System.Drawing.Size(147, 13);
+            this.lblCard3Specs.Size = new System.Drawing.Size(198, 19);
             this.lblCard3Specs.TabIndex = 3;
             this.lblCard3Specs.Text = "🛏 1 BR   🚿 1 BA   ⬚ 22 sqm";
             // 
@@ -518,7 +517,7 @@
             this.lblCard3Price.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
             this.lblCard3Price.Location = new System.Drawing.Point(12, 252);
             this.lblCard3Price.Name = "lblCard3Price";
-            this.lblCard3Price.Size = new System.Drawing.Size(98, 20);
+            this.lblCard3Price.Size = new System.Drawing.Size(121, 25);
             this.lblCard3Price.TabIndex = 4;
             this.lblCard3Price.Text = "₱15,000/mo";
             // 
@@ -531,13 +530,13 @@
             this.lblCard3Tag.Location = new System.Drawing.Point(248, 258);
             this.lblCard3Tag.Name = "lblCard3Tag";
             this.lblCard3Tag.Padding = new System.Windows.Forms.Padding(6, 2, 6, 2);
-            this.lblCard3Tag.Size = new System.Drawing.Size(53, 17);
+            this.lblCard3Tag.Size = new System.Drawing.Size(60, 23);
             this.lblCard3Tag.TabIndex = 5;
             this.lblCard3Tag.Text = "Studio";
             // 
             // CustomerDashboardForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(245)))), ((int)(((byte)(245)))));
             this.ClientSize = new System.Drawing.Size(1100, 700);
@@ -546,6 +545,7 @@
             this.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.Name = "CustomerDashboardForm";
             this.Text = "PropHub – Browse Properties";
+            this.Load += new System.EventHandler(this.CustomerDashboardForm_Load);
             this.pnlNav.ResumeLayout(false);
             this.pnlNav.PerformLayout();
             this.pnlBody.ResumeLayout(false);
@@ -553,7 +553,6 @@
             this.pnlFilters.ResumeLayout(false);
             this.pnlFilters.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.trkPrice)).EndInit();
-            this.pnlCards.ResumeLayout(false);
             this.pnlCard1.ResumeLayout(false);
             this.pnlCard1.PerformLayout();
             this.pnlCard1Img.ResumeLayout(false);

@@ -34,10 +34,11 @@ namespace FinalProject
             {
                 Panel emptyPanel = new Panel
                 {
-                    Size = new Size(960, 150),
+                    Size = new Size(listingsPanel.ClientSize.Width - 25, 150),
                     Location = new Point(10, 10),
                     BackColor = Color.White,
-                    BorderStyle = BorderStyle.FixedSingle
+                    BorderStyle = BorderStyle.FixedSingle,
+                    Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right
                 };
 
                 emptyPanel.Controls.Add(new Label

@@ -49,34 +49,38 @@
             // txtTitle
             // 
             this.txtTitle.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtTitle.Location = new System.Drawing.Point(180, 30);
+            this.txtTitle.Location = new System.Drawing.Point(240, 37);
+            this.txtTitle.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtTitle.Name = "txtTitle";
-            this.txtTitle.Size = new System.Drawing.Size(350, 25);
+            this.txtTitle.Size = new System.Drawing.Size(465, 30);
             this.txtTitle.TabIndex = 0;
             // 
             // txtLocation
             // 
             this.txtLocation.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtLocation.Location = new System.Drawing.Point(180, 80);
+            this.txtLocation.Location = new System.Drawing.Point(240, 98);
+            this.txtLocation.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtLocation.Name = "txtLocation";
-            this.txtLocation.Size = new System.Drawing.Size(350, 25);
+            this.txtLocation.Size = new System.Drawing.Size(465, 30);
             this.txtLocation.TabIndex = 1;
             // 
             // txtPrice
             // 
             this.txtPrice.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtPrice.Location = new System.Drawing.Point(180, 180);
+            this.txtPrice.Location = new System.Drawing.Point(240, 222);
+            this.txtPrice.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtPrice.Name = "txtPrice";
-            this.txtPrice.Size = new System.Drawing.Size(200, 25);
+            this.txtPrice.Size = new System.Drawing.Size(265, 30);
             this.txtPrice.TabIndex = 3;
             // 
             // txtDetails
             // 
             this.txtDetails.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtDetails.Location = new System.Drawing.Point(180, 230);
+            this.txtDetails.Location = new System.Drawing.Point(240, 283);
+            this.txtDetails.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtDetails.Multiline = true;
             this.txtDetails.Name = "txtDetails";
-            this.txtDetails.Size = new System.Drawing.Size(350, 100);
+            this.txtDetails.Size = new System.Drawing.Size(465, 122);
             this.txtDetails.TabIndex = 4;
             // 
             // cmbPropertyType
@@ -86,18 +90,20 @@
             this.cmbPropertyType.Items.AddRange(new object[] {
             "Sale",
             "Rent"});
-            this.cmbPropertyType.Location = new System.Drawing.Point(180, 130);
+            this.cmbPropertyType.Location = new System.Drawing.Point(240, 160);
+            this.cmbPropertyType.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cmbPropertyType.Name = "cmbPropertyType";
-            this.cmbPropertyType.Size = new System.Drawing.Size(150, 25);
+            this.cmbPropertyType.Size = new System.Drawing.Size(199, 31);
             this.cmbPropertyType.TabIndex = 2;
             // 
             // picPropertyImage
             // 
             this.picPropertyImage.BackColor = System.Drawing.Color.LightGray;
             this.picPropertyImage.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.picPropertyImage.Location = new System.Drawing.Point(180, 350);
+            this.picPropertyImage.Location = new System.Drawing.Point(240, 431);
+            this.picPropertyImage.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.picPropertyImage.Name = "picPropertyImage";
-            this.picPropertyImage.Size = new System.Drawing.Size(200, 150);
+            this.picPropertyImage.Size = new System.Drawing.Size(266, 184);
             this.picPropertyImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.picPropertyImage.TabIndex = 5;
             this.picPropertyImage.TabStop = false;
@@ -106,9 +112,10 @@
             // 
             this.btnBrowseImage.BackColor = System.Drawing.Color.LightGray;
             this.btnBrowseImage.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnBrowseImage.Location = new System.Drawing.Point(400, 420);
+            this.btnBrowseImage.Location = new System.Drawing.Point(533, 517);
+            this.btnBrowseImage.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnBrowseImage.Name = "btnBrowseImage";
-            this.btnBrowseImage.Size = new System.Drawing.Size(120, 35);
+            this.btnBrowseImage.Size = new System.Drawing.Size(160, 43);
             this.btnBrowseImage.TabIndex = 6;
             this.btnBrowseImage.Text = "Browse Image";
             this.btnBrowseImage.UseVisualStyleBackColor = false;
@@ -121,9 +128,10 @@
             this.btnSave.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSave.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.btnSave.ForeColor = System.Drawing.Color.White;
-            this.btnSave.Location = new System.Drawing.Point(180, 540);
+            this.btnSave.Location = new System.Drawing.Point(240, 665);
+            this.btnSave.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(150, 45);
+            this.btnSave.Size = new System.Drawing.Size(200, 55);
             this.btnSave.TabIndex = 7;
             this.btnSave.Text = "Save Property";
             this.btnSave.UseVisualStyleBackColor = false;
@@ -135,9 +143,10 @@
             this.btnCancel.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCancel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.btnCancel.Location = new System.Drawing.Point(360, 540);
+            this.btnCancel.Location = new System.Drawing.Point(480, 665);
+            this.btnCancel.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnCancel.Name = "btnCancel";
-            this.btnCancel.Size = new System.Drawing.Size(150, 45);
+            this.btnCancel.Size = new System.Drawing.Size(200, 55);
             this.btnCancel.TabIndex = 8;
             this.btnCancel.Text = "Cancel";
             this.btnCancel.UseVisualStyleBackColor = false;
@@ -146,63 +155,69 @@
             // lblTitle
             // 
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.lblTitle.Location = new System.Drawing.Point(30, 30);
+            this.lblTitle.Location = new System.Drawing.Point(40, 37);
+            this.lblTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(150, 25);
+            this.lblTitle.Size = new System.Drawing.Size(200, 31);
             this.lblTitle.TabIndex = 9;
             this.lblTitle.Text = "Property Title:";
             // 
             // lblLocation
             // 
             this.lblLocation.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.lblLocation.Location = new System.Drawing.Point(30, 80);
+            this.lblLocation.Location = new System.Drawing.Point(40, 98);
+            this.lblLocation.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblLocation.Name = "lblLocation";
-            this.lblLocation.Size = new System.Drawing.Size(150, 25);
+            this.lblLocation.Size = new System.Drawing.Size(200, 31);
             this.lblLocation.TabIndex = 10;
             this.lblLocation.Text = "Location:";
             // 
             // lblPropertyType
             // 
             this.lblPropertyType.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.lblPropertyType.Location = new System.Drawing.Point(30, 130);
+            this.lblPropertyType.Location = new System.Drawing.Point(40, 160);
+            this.lblPropertyType.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblPropertyType.Name = "lblPropertyType";
-            this.lblPropertyType.Size = new System.Drawing.Size(150, 25);
+            this.lblPropertyType.Size = new System.Drawing.Size(200, 31);
             this.lblPropertyType.TabIndex = 11;
             this.lblPropertyType.Text = "Property Type:";
             // 
             // lblPrice
             // 
             this.lblPrice.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.lblPrice.Location = new System.Drawing.Point(30, 180);
+            this.lblPrice.Location = new System.Drawing.Point(40, 222);
+            this.lblPrice.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblPrice.Name = "lblPrice";
-            this.lblPrice.Size = new System.Drawing.Size(150, 25);
+            this.lblPrice.Size = new System.Drawing.Size(200, 31);
             this.lblPrice.TabIndex = 12;
             this.lblPrice.Text = "Price (₱):";
             // 
             // lblDetails
             // 
             this.lblDetails.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.lblDetails.Location = new System.Drawing.Point(30, 230);
+            this.lblDetails.Location = new System.Drawing.Point(40, 283);
+            this.lblDetails.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblDetails.Name = "lblDetails";
-            this.lblDetails.Size = new System.Drawing.Size(150, 25);
+            this.lblDetails.Size = new System.Drawing.Size(200, 31);
             this.lblDetails.TabIndex = 13;
             this.lblDetails.Text = "Property Details:";
             // 
             // lblImage
             // 
             this.lblImage.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.lblImage.Location = new System.Drawing.Point(30, 350);
+            this.lblImage.Location = new System.Drawing.Point(40, 431);
+            this.lblImage.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblImage.Name = "lblImage";
-            this.lblImage.Size = new System.Drawing.Size(150, 25);
+            this.lblImage.Size = new System.Drawing.Size(200, 31);
             this.lblImage.TabIndex = 14;
             this.lblImage.Text = "Property Image:";
             // 
             // AddPropertyForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(600, 650);
+            this.ClientSize = new System.Drawing.Size(800, 800);
             this.Controls.Add(this.lblImage);
             this.Controls.Add(this.lblDetails);
             this.Controls.Add(this.lblPrice);
@@ -218,9 +233,11 @@
             this.Controls.Add(this.txtPrice);
             this.Controls.Add(this.txtLocation);
             this.Controls.Add(this.txtTitle);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "AddPropertyForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Add New Property";
+            this.Load += new System.EventHandler(this.AddPropertyForm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.picPropertyImage)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
